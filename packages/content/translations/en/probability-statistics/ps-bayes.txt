@@ -10,8 +10,8 @@ Find the observation's total probability
 Total probability adds paths from every source, not only the intuitively appealing branch.
 Calculate the posterior
 Bayes divides the target-source path by all paths producing the observation. With a low prior, even a modest false-positive rate matters.
-Source events form a disjoint exhaustive partition, and the observation satisfies $P(D)>0$.
-Source events form a disjoint exhaustive partition, and the observation satisfies $P(D)>0$.
+Find the probability of each source given an observation.
+The sources form a disjoint and exhaustive partition. Each source satisfies $P(H_j)>0$, and the observation satisfies $P(D)>0$.
 Posteriors depend on base rates and the model's conditional probabilities.
 Partition the observation by source.
 Add the disjoint paths.
@@ -38,9 +38,9 @@ Does high sensitivity guarantee near certainty after a positive result?
 Base rate and false-positive rate are still missing.
 A low-prevalence population may contribute many false positives.
 No.
-If the observation has equal likelihood under both sources, does it change source probabilities?
-The common factor cancels.
-Posterior equals prior.
+An observation has the same positive likelihood under both sources. Does seeing it change the source probabilities?
+The numerator and denominator share the same positive factor.
+Cancel the common likelihood to recover the prior. If both likelihoods are zero, the observation has probability zero and this formula gives no posterior.
 No.
 What belongs in Bayes' denominator?
 Only the target source
