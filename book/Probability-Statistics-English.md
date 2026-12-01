@@ -1721,13 +1721,13 @@ Bayes divides the target-source path by all paths producing the observation. Wit
 
 ### Definition and conditions
 
-Source events form a disjoint exhaustive partition, and the observation satisfies $P(D)>0$.
+Find the probability of each source given an observation.
 
 $$
 P(H_i\mid D)=\frac{P(H_i)P(D\mid H_i)}{\sum_jP(H_j)P(D\mid H_j)}
 $$
 
-- Source events form a disjoint exhaustive partition, and the observation satisfies $P(D)>0$.
+- The sources form a disjoint and exhaustive partition. Each source satisfies $P(H_j)>0$, and the observation satisfies $P(D)>0$.
 - Posteriors depend on base rates and the model's conditional probabilities.
 
 ### Derivation
@@ -1824,13 +1824,13 @@ Answer: No.
 
 - A low-prevalence population may contribute many false positives.
 
-**4. If the observation has equal likelihood under both sources, does it change source probabilities?**
+**4. An observation has the same positive likelihood under both sources. Does seeing it change the source probabilities?**
 
-Hint: The common factor cancels.
+Hint: The numerator and denominator share the same positive factor.
 
 Answer: No.
 
-- Posterior equals prior.
+- Cancel the common likelihood to recover the prior. If both likelihoods are zero, the observation has probability zero and this formula gives no posterior.
 
 Prerequisites: Conditional probability and the multiplication rule, Independence, disjointness, and repeated trials.
 

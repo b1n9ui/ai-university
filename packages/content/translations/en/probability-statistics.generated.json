@@ -3035,10 +3035,10 @@
         }
       ],
       "formalDefinition": {
-        "text": "Source events form a disjoint exhaustive partition, and the observation satisfies $P(D)>0$.",
+        "text": "Find the probability of each source given an observation.",
         "latex": "P(H_i\\mid D)=\\frac{P(H_i)P(D\\mid H_i)}{\\sum_jP(H_j)P(D\\mid H_j)}",
         "conditions": [
-          "Source events form a disjoint exhaustive partition, and the observation satisfies $P(D)>0$.",
+          "The sources form a disjoint and exhaustive partition. Each source satisfies $P(H_j)>0$, and the observation satisfies $P(D)>0$.",
           "Posteriors depend on base rates and the model's conditional probabilities."
         ]
       },
@@ -3114,10 +3114,10 @@
         },
         {
           "id": "ps-bayes-q4",
-          "problem": "If the observation has equal likelihood under both sources, does it change source probabilities?",
-          "hint": "The common factor cancels.",
+          "problem": "An observation has the same positive likelihood under both sources. Does seeing it change the source probabilities?",
+          "hint": "The numerator and denominator share the same positive factor.",
           "solution": [
-            "Posterior equals prior."
+            "Cancel the common likelihood to recover the prior. If both likelihoods are zero, the observation has probability zero and this formula gives no posterior."
           ],
           "answer": "No.",
           "difficulty": 2,
