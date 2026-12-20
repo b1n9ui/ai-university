@@ -20,15 +20,15 @@
   ],
   "derivation": [
     {
-      "text": "两解的差满足积分关系。",
+      "text": "两条同初值的解在初值附近的公共区间上满足积分关系。",
       "latex": "y_1(t)-y_2(t)=\\int_{t_0}^t[f(s,y_1(s))-f(s,y_2(s))]ds"
     },
     {
-      "text": "用 Lipschitz 常数控制差异。",
-      "latex": "\\lvert y_1(t)-y_2(t)\\rvert\\le L\\int_{t_0}^t\\lvert y_1(s)-y_2(s)\\rvert ds"
+      "text": "取绝对值后，积分上下限必须按时间从小到大排列；这也适用于向过去求解。",
+      "latex": "\\lvert y_1(t)-y_2(t)\\rvert\\le L\\int_{\\min(t_0,t)}^{\\max(t_0,t)}\\lvert y_1(s)-y_2(s)\\rvert ds"
     },
     {
-      "text": "积分不等式迫使同初值差异为零。",
+      "text": "缩短公共区间到 $|t-t_0|\\le\\delta$，使 $L\\delta<1$。设其中两解差的绝对值的最大值为 $M$，则 $M\\le L\\delta M$，所以 $M=0$，两解局部重合。",
       "latex": "y_1(t_0)=y_2(t_0)\\Rightarrow y_1=y_2"
     }
   ],
