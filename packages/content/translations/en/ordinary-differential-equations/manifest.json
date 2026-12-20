@@ -4322,7 +4322,7 @@
     },
     "ode-existence": {
       "source": "packages/content/ordinary-differential-equations/lessons/ode-existence.json",
-      "sha256": "e62c7f01cfc7672e6c88d82b8052f8609620720142a68da8203501e884fd5240",
+      "sha256": "1736984220b1eed244aee65ac687efaea4e51c27f00153f0e147b4fbaf841932",
       "fields": [
         {
           "path": "/title",
@@ -4358,15 +4358,15 @@
         },
         {
           "path": "/derivation/0/text",
-          "value": "两解的差满足积分关系。"
+          "value": "两条同初值的解在初值附近的公共区间上满足积分关系。"
         },
         {
           "path": "/derivation/1/text",
-          "value": "用 Lipschitz 常数控制差异。"
+          "value": "取绝对值后，积分上下限必须按时间从小到大排列；这也适用于向过去求解。"
         },
         {
           "path": "/derivation/2/text",
-          "value": "积分不等式迫使同初值差异为零。"
+          "value": "缩短公共区间到 $|t-t_0|\\le\\delta$，使 $L\\delta<1$。设其中两解差的绝对值的最大值为 $M$，则 $M\\le L\\delta M$，所以 $M=0$，两解局部重合。"
         },
         {
           "path": "/workedExamples/0/title",

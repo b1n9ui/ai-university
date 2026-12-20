@@ -1754,19 +1754,19 @@ $$
 
 ### Derivation
 
-The difference of two solutions satisfies an integral relation.
+Two solutions with the same initial data satisfy the integral relation on their common interval near the initial point.
 
 $$
 y_1(t)-y_2(t)=\int_{t_0}^t[f(s,y_1(s))-f(s,y_2(s))]ds
 $$
 
-Bound the difference using a Lipschitz constant.
+After taking absolute values, integrate from the earlier time to the later time. This also covers solving backward in time.
 
 $$
-\lvert y_1(t)-y_2(t)\rvert\le L\int_{t_0}^t\lvert y_1(s)-y_2(s)\rvert ds
+\lvert y_1(t)-y_2(t)\rvert\le L\int_{\min(t_0,t)}^{\max(t_0,t)}\lvert y_1(s)-y_2(s)\rvert ds
 $$
 
-An integral inequality forces solutions with the same initial data to coincide.
+Shorten the common interval to $|t-t_0|\le\delta$ with $L\delta<1$. Let $M$ be the maximum absolute difference of the two solutions there. Then $M\le L\delta M$, so $M=0$ and the solutions coincide locally.
 
 $$
 y_1(t_0)=y_2(t_0)\Rightarrow y_1=y_2

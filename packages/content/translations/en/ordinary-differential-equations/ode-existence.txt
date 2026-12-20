@@ -6,9 +6,9 @@ Uniqueness hypotheses
 Local Lipschitz dependence on the state gives a unique local solution. A continuous state partial derivative is a common sufficient condition.
 What if a hypothesis fails?
 The theorem is unavailable; nonexistence or nonuniqueness does not automatically follow. Analyze the example. $y'=3\lvert y\rvert^{2/3}$ at zero does provide nonuniqueness.
-The difference of two solutions satisfies an integral relation.
-Bound the difference using a Lipschitz constant.
-An integral inequality forces solutions with the same initial data to coincide.
+Two solutions with the same initial data satisfy the integral relation on their common interval near the initial point.
+After taking absolute values, integrate from the earlier time to the later time. This also covers solving backward in time.
+Shorten the common interval to $|t-t_0|\le\delta$ with $L\delta<1$. Let $M$ be the maximum absolute difference of the two solutions there. Then $M\le L\delta M$, so $M=0$ and the solutions coincide locally.
 A smooth right-hand side
 Is $y'=t+y^2,y(0)=1$ locally unique?
 The polynomial right-hand side is continuous.
